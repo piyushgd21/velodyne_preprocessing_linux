@@ -2,9 +2,9 @@
 #include <map>
 #include <pcap.h>
 #include <pcl/point_types.h>
-#include "../header/tic_toc.h"
-#include "../header/common.h"
-#include "../header/PcapData.h"
+#include "header/tic_toc.h"
+#include "header/common.h"
+#include "header/PcapData.h"
 #include <boost/filesystem.hpp>
 
 
