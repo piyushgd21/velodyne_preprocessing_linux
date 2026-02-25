@@ -1,4 +1,3 @@
-Now let me check the README and main code files to understand what this repository does:Now let me look at the main code files to understand what it does:Based on the code I've reviewed, here's what this repository does:
 
 ## **Velodyne LiDAR PCAP Preprocessing Tool**
 
